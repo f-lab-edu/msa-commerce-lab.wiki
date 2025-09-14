@@ -5,7 +5,7 @@
 - 🔧 Spring Boot와의 원활한 통합
 - 💾 효율적인 리소스 사용
 
-## 🤔 고려한 옵션
+## 🤔 Jedis VS Lettuce
 
 ### Option 1: Jedis
 
