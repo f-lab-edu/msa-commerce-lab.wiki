@@ -7,3 +7,4 @@
 ### 알아보기
 - [[Redis‐Lettuce: Redis 클라이언트로 Lettuce 선택]]
 - [[직렬화: GenericJackson2JsonRedisSerializer 사용]]
+- [[헥사고날 아키텍처에서 의존 역전 원칙(DIP)]]
