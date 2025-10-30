@@ -36,7 +36,7 @@ OrderEntity entity = mapper.toEntity(order);
 
 ---
 
-### 방법 2: JPA 어노테이션 허용 (현재 PR #65 방식)
+### 방법 2: JPA 어노테이션 허용 (현재 PR #58 방식)
 
 ```java
 // 도메인에 JPA 어노테이션 포함
@@ -106,7 +106,7 @@ orders.forEach(order -> order.getItems().size()); // N번 쿼리
 List<Order> findAllWithItems(); // 1번 JOIN 쿼리
 ```
 
-## PR #65에서 선택한 방식
+## PR #58에서 선택한 방식
 
 **현재 구현**: 방법 2 (JPA 어노테이션 허용)
 
