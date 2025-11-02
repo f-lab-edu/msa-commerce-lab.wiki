@@ -334,9 +334,3 @@ public class GlobalExceptionHandler {
 3. **중첩 객체 필드**에는 `@Valid` 사용
 4. **검증 그룹이 필요한 경우** `@Validated(Group.class)` 사용
 5. **Service Layer**에서 메소드 파라미터 검증이 필요하면 `@Validated` 사용
-
-## 참고 자료
-
-- [Jakarta Bean Validation Specification](https://jakarta.ee/specifications/bean-validation/)
-- [Spring Framework Validation Documentation](https://docs.spring.io/spring-framework/reference/core/validation.html)
-- [Baeldung: @Valid vs @Validated](https://www.baeldung.com/spring-valid-vs-validated)
