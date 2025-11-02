@@ -33,7 +33,7 @@ Adapter (JPA, REST 등)
 - **Port**: 도메인이 정의한 인터페이스
 - **Adapter**: Port를 구현한 구체적인 기술 (JPA, REST API 등)
 
-### PR #65에서 적용한 방식
+### PR #58에서 적용한 방식
 
 ```java
 // 1. Port 정의 (domain/port/out/OrderRepository.java)
